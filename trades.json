@@ -2072,9 +2072,10 @@
     "tp3": 3632.17676,
     "tp1_hit": true,
     "tp2_hit": true,
-    "tp3_hit": false,
-    "status": "open",
+    "tp3_hit": true,
+    "status": "closed:tp3",
     "opened_at": "2026-11-30T03:15:33.614713+00:00",
-    "id": 87
+    "id": 87,
+    "closed_at": "2026-11-30T13:36:30.732666+00:00"
   }
 ]
