@@ -2198,5 +2198,28 @@
     "opened_at": "2026-12-03T08:15:37.984280+00:00",
     "id": 92,
     "closed_at": "2026-12-03T09:45:26.645979+00:00"
+  },
+  {
+    "symbol": "XAU/USD",
+    "direction": "BUY",
+    "grade": "B",
+    "score": 3,
+    "max_score": 5,
+    "conditions_met": [
+      "Volatility expanding (ATR > average)",
+      "ADX confirms trending market (ADX > 20)",
+      "Breaking upper Bollinger band"
+    ],
+    "entry": 3751.82136,
+    "stop_loss": 3739.82136,
+    "tp1": 3763.82136,
+    "tp2": 3775.82136,
+    "tp3": 3787.82136,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "status": "open",
+    "opened_at": "2026-12-03T13:15:23.736381+00:00",
+    "id": 93
   }
 ]
