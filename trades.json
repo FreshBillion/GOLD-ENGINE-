@@ -2263,7 +2263,7 @@
     "tp1": 3803.07896,
     "tp2": 3813.07896,
     "tp3": 3823.07896,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "status": "open",
