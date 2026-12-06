@@ -2246,5 +2246,28 @@
     "opened_at": "2026-12-03T22:15:27.295359+00:00",
     "id": 94,
     "closed_at": "2026-12-04T01:03:32.060404+00:00"
+  },
+  {
+    "symbol": "XAU/USD",
+    "direction": "BUY",
+    "grade": "B",
+    "score": 3,
+    "max_score": 5,
+    "conditions_met": [
+      "RSI reclaiming 40 from oversold",
+      "ADX confirms trending market (ADX > 20)",
+      "Breaking upper Bollinger band"
+    ],
+    "entry": 3793.07896,
+    "stop_loss": 3783.07896,
+    "tp1": 3803.07896,
+    "tp2": 3813.07896,
+    "tp3": 3823.07896,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "status": "open",
+    "opened_at": "2026-12-06T15:15:23.740601+00:00",
+    "id": 95
   }
 ]
