@@ -2604,9 +2604,10 @@
     "tp3": 3643.25245,
     "tp1_hit": true,
     "tp2_hit": true,
-    "tp3_hit": false,
-    "status": "open",
+    "tp3_hit": true,
+    "status": "closed:tp3",
     "opened_at": "2026-12-18T03:15:34.148618+00:00",
-    "id": 109
+    "id": 109,
+    "closed_at": "2026-12-18T13:36:30.544414+00:00"
   }
 ]
