@@ -2701,8 +2701,9 @@
     "tp1_hit": true,
     "tp2_hit": true,
     "tp3_hit": false,
-    "status": "open",
+    "status": "closed:sl",
     "opened_at": "2026-12-22T07:15:26.122473+00:00",
-    "id": 113
+    "id": 113,
+    "closed_at": "2026-12-22T14:18:34.631974+00:00"
   }
 ]
