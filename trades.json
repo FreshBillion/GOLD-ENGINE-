@@ -2825,5 +2825,28 @@
     "opened_at": "2026-12-29T16:45:36.610281+00:00",
     "id": 118,
     "closed_at": "2026-12-30T05:15:31.995204+00:00"
+  },
+  {
+    "symbol": "XAU/USD",
+    "direction": "SELL",
+    "grade": "B",
+    "score": 3,
+    "max_score": 5,
+    "conditions_met": [
+      "MACD bearish cross",
+      "ADX confirms trending market (ADX > 20)",
+      "Breaking lower Bollinger band"
+    ],
+    "entry": 3527.96262,
+    "stop_loss": 3539.96262,
+    "tp1": 3515.96262,
+    "tp2": 3503.96262,
+    "tp3": 3491.96262,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "status": "open",
+    "opened_at": "2026-12-30T13:15:35.902015+00:00",
+    "id": 119
   }
 ]
