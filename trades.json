@@ -2874,5 +2874,28 @@
     "opened_at": "2026-12-30T17:30:33.980627+00:00",
     "id": 120,
     "closed_at": "2026-12-30T19:18:30.635726+00:00"
+  },
+  {
+    "symbol": "XAU/USD",
+    "direction": "SELL",
+    "grade": "B",
+    "score": 3,
+    "max_score": 5,
+    "conditions_met": [
+      "RSI losing 60 from overbought",
+      "Volatility expanding (ATR > average)",
+      "ADX confirms trending market (ADX > 20)"
+    ],
+    "entry": 3577.49002,
+    "stop_loss": 3589.49002,
+    "tp1": 3565.49002,
+    "tp2": 3553.49002,
+    "tp3": 3541.49002,
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "tp3_hit": false,
+    "status": "open",
+    "opened_at": "2026-12-31T05:15:29.690016+00:00",
+    "id": 121
   }
 ]
