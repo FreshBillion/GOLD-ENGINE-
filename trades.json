@@ -2891,7 +2891,7 @@
     "tp1": 3565.49002,
     "tp2": 3553.49002,
     "tp3": 3541.49002,
-    "tp1_hit": false,
+    "tp1_hit": true,
     "tp2_hit": false,
     "tp3_hit": false,
     "status": "open",
